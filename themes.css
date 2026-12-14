@@ -1,0 +1,316 @@
+/* =========================================================
+   テーマ（色）とドット風パーツ
+   ブラウザ本体（index.html）とホーム画面（start.html）の両方で使うよ
+   色を足したいときは、下のブロックをまねして増やしてね
+   ========================================================= */
+
+/* グレー（デフォルト） */
+:root,
+[data-theme="gray"] {
+  --bg: #e9ebf1;       /* 背景 */
+  --dot: #d6d9e4;      /* 背景のドット */
+  --panel: #ffffff;    /* パネルの中 */
+  --soft: #f4f5f9;     /* 少しだけ色のある面 */
+  --frame: #d4d6e0;    /* パネルのフチ */
+  --shadow: #a7aaba;   /* パネルの影 */
+  --ink: #4b4c58;      /* 文字 */
+  --muted: #9a9cab;    /* うすい文字 */
+  --chip: #8c8e9c;     /* ラベル */
+  --chip-edge: #6f7181;
+  --accent: #8e9acb;   /* アクセント */
+  --sky1: #e6eaf6;     /* おへやの壁（上） */
+  --sky2: #c9d0ea;     /* おへやの壁（下） */
+  --floor: #d7dcee;    /* 床 */
+  --rug: #bcc4e2;      /* ラグ */
+  --swatch: #a7aaba;   /* 色えらびボタンの色 */
+}
+
+/* 黄色（クリーム寄りのやさしい黄色） */
+[data-theme="yellow"] {
+  --bg: #f8f5e7;
+  --dot: #ece4c9;
+  --panel: #fffef8;
+  --soft: #fbf7ea;
+  --frame: #ebdeb9;
+  --shadow: #cbb885;
+  --ink: #574935;
+  --muted: #a8987a;
+  --chip: #bea568;
+  --chip-edge: #a08a50;
+  --accent: #ddba57;
+  --sky1: #fdf8e6;
+  --sky2: #f3e6bf;
+  --floor: #f2e6c4;
+  --rug: #e8d59e;
+  --swatch: #e6cc7a;
+}
+
+/* 茶色（ミルクティー） */
+[data-theme="milk"] {
+  --bg: #f1ece6;
+  --dot: #e2d9cf;
+  --panel: #fffdfb;
+  --soft: #f7f3ef;
+  --frame: #ddd1c4;
+  --shadow: #b6a593;
+  --ink: #54473d;
+  --muted: #a39383;
+  --chip: #a08b7b;
+  --chip-edge: #86725f;
+  --accent: #b8977c;
+  --sky1: #f7f3ef;
+  --sky2: #ddd1c4;
+  --floor: #e2d9cf;
+  --rug: #ddd1c4;
+  --swatch: #c9ad95;
+}
+
+/* ピンク（くすみピンク） */
+[data-theme="pink"] {
+  --bg: #f4ecee;
+  --dot: #e8d8dc;
+  --panel: #fffcfd;
+  --soft: #f9f3f4;
+  --frame: #e3d0d5;
+  --shadow: #bfa2aa;
+  --ink: #58454b;
+  --muted: #ad959c;
+  --chip: #a98d95;
+  --chip-edge: #8e737b;
+  --accent: #d495a6;
+  --sky1: #f9f3f4;
+  --sky2: #e3d0d5;
+  --floor: #e8d8dc;
+  --rug: #e3d0d5;
+  --swatch: #dcaab8;
+}
+
+/* 緑（くすみミント） */
+[data-theme="green"] {
+  --bg: #e9f1ee;
+  --dot: #d4e3dd;
+  --panel: #fcfefd;
+  --soft: #f1f7f4;
+  --frame: #cfe0d9;
+  --shadow: #97b3a8;
+  --ink: #3d5049;
+  --muted: #8ba399;
+  --chip: #86a097;
+  --chip-edge: #6b857c;
+  --accent: #7fb8a4;
+  --sky1: #f1f7f4;
+  --sky2: #cfe0d9;
+  --floor: #d4e3dd;
+  --rug: #cfe0d9;
+  --swatch: #9ccbb9;
+}
+
+/* 青（くすみ水色） */
+[data-theme="sky"] {
+  --bg: #e8eef3;
+  --dot: #d3dde7;
+  --panel: #fdfeff;
+  --soft: #f1f5f8;
+  --frame: #cdd9e4;
+  --shadow: #98abbd;
+  --ink: #3f4c58;
+  --muted: #8e9cab;
+  --chip: #8697a8;
+  --chip-edge: #6c7d8f;
+  --accent: #7fa7c9;
+  --sky1: #f1f5f8;
+  --sky2: #cdd9e4;
+  --floor: #d3dde7;
+  --rug: #cdd9e4;
+  --swatch: #9dbbd6;
+}
+
+/* ===== ダークモード（色ごとに、暗いバージョン） ===== */
+[data-mode="dark"][data-theme="gray"],
+[data-mode="dark"] [data-theme="gray"] {
+  color-scheme: dark;
+  --bg: #26272e;
+  --dot: #30323b;
+  --panel: #31333c;
+  --soft: #2b2d35;
+  --frame: #464958;
+  --shadow: #16171c;
+  --ink: #e2e3ea;
+  --muted: #8d90a0;
+  --chip: #6b6e80;
+  --chip-edge: #55586a;
+  --accent: #9aa6d8;
+  --sky1: #2b2d35;
+  --sky2: #464958;
+  --floor: #31333c;
+  --rug: #464958;
+}
+[data-mode="dark"][data-theme="yellow"],
+[data-mode="dark"] [data-theme="yellow"] {
+  color-scheme: dark;
+  --bg: #2a2620;
+  --dot: #353026;
+  --panel: #343026;
+  --soft: #2e2a22;
+  --frame: #51483a;
+  --shadow: #181611;
+  --ink: #efe7d4;
+  --muted: #a39679;
+  --chip: #887654;
+  --chip-edge: #6c5e42;
+  --accent: #d9bc6a;
+  --sky1: #2e2a22;
+  --sky2: #51483a;
+  --floor: #343026;
+  --rug: #51483a;
+}
+[data-mode="dark"][data-theme="sky"],
+[data-mode="dark"] [data-theme="sky"] {
+  color-scheme: dark;
+  --bg: #222830;
+  --dot: #2c333d;
+  --panel: #2b333c;
+  --soft: #262d35;
+  --frame: #414d5a;
+  --shadow: #13171c;
+  --ink: #dde5ee;
+  --muted: #8796a6;
+  --chip: #5f7a90;
+  --chip-edge: #4c6375;
+  --accent: #8fb3d1;
+  --sky1: #262d35;
+  --sky2: #414d5a;
+  --floor: #2b333c;
+  --rug: #414d5a;
+}
+[data-mode="dark"][data-theme="pink"],
+[data-mode="dark"] [data-theme="pink"] {
+  color-scheme: dark;
+  --bg: #2c2428;
+  --dot: #382e33;
+  --panel: #372d32;
+  --soft: #31282c;
+  --frame: #54434b;
+  --shadow: #191416;
+  --ink: #f0e3e7;
+  --muted: #a68f97;
+  --chip: #8d6a75;
+  --chip-edge: #72545e;
+  --accent: #dba0b1;
+  --sky1: #31282c;
+  --sky2: #54434b;
+  --floor: #372d32;
+  --rug: #54434b;
+}
+[data-mode="dark"][data-theme="green"],
+[data-mode="dark"] [data-theme="green"] {
+  color-scheme: dark;
+  --bg: #212a27;
+  --dot: #2b3531;
+  --panel: #2a3430;
+  --soft: #252e2b;
+  --frame: #3f514a;
+  --shadow: #121815;
+  --ink: #dfebe6;
+  --muted: #88a097;
+  --chip: #5f8676;
+  --chip-edge: #4b6c5f;
+  --accent: #8cc3ae;
+  --sky1: #252e2b;
+  --sky2: #3f514a;
+  --floor: #2a3430;
+  --rug: #3f514a;
+}
+
+[data-mode="dark"][data-theme="milk"],
+[data-mode="dark"] [data-theme="milk"] {
+  color-scheme: dark;
+  --bg: #2a2622;
+  --dot: #35302b;
+  --panel: #342f2a;
+  --soft: #2e2a25;
+  --frame: #4f463e;
+  --shadow: #181513;
+  --ink: #ece4dc;
+  --muted: #a0938a;
+  --chip: #85725f;
+  --chip-edge: #6a5b4c;
+  --accent: #c9a78c;
+  --sky1: #2e2a25;
+  --sky2: #4f463e;
+  --floor: #342f2a;
+  --rug: #4f463e;
+}
+
+/* ---------------------------------------------------------
+   ドット風フォント（fonts フォルダの DotGothic16 を使うよ）
+   このブラウザの中だけで使われて、パソコン全体には影響しません
+   DotGothic16 は SIL Open Font License 1.1 のフリーフォントです
+   --------------------------------------------------------- */
+@font-face {
+  font-family: "MyDotFont";
+  src: url("fonts/DotGothic16-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root {
+  --font: "MyDotFont", "Yu Gothic UI", "Hiragino Maru Gothic ProN", "Meiryo", sans-serif;
+}
+
+/* ドット文字は太字にするとつぶれるので、太字をやめてくっきりさせる */
+body, button, input, textarea, select { -webkit-font-smoothing: none; }
+* { font-synthesis: none; }
+
+/* ---------------------------------------------------------
+   ドットのパネル：角がカクッと欠けたフチ＋階段状の影
+   （まわりに 4px、右と下に 8px くらいの余白をとってね）
+   --------------------------------------------------------- */
+.px {
+  background: var(--panel);
+  box-shadow:
+    -4px 0 0 0 var(--frame),
+    4px 0 0 0 var(--frame),
+    0 -4px 0 0 var(--frame),
+    0 4px 0 0 var(--frame),
+    8px 4px 0 0 var(--shadow),
+    4px 8px 0 0 var(--shadow);
+}
+
+/* 小さめのドットパネル */
+.px-sm {
+  background: var(--panel);
+  box-shadow:
+    -2px 0 0 0 var(--frame),
+    2px 0 0 0 var(--frame),
+    0 -2px 0 0 var(--frame),
+    0 2px 0 0 var(--frame),
+    4px 2px 0 0 var(--shadow),
+    2px 4px 0 0 var(--shadow);
+}
+
+/* ラベル（グレーの札みたいなやつ） */
+.chip {
+  display: inline-block;
+  padding: 3px 10px;
+  background: var(--chip);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 1px;
+  box-shadow:
+    -2px 0 0 0 var(--chip-edge),
+    2px 0 0 0 var(--chip-edge),
+    0 -2px 0 0 var(--chip-edge),
+    0 2px 0 0 var(--chip-edge);
+}
+
+/* ドットっぽいスクロールバー（Pixscope本体・ホーム・Nook共通） */
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track { background: var(--soft); box-shadow: inset 2px 2px 0 var(--frame); }
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--accent) 45%, var(--soft));
+  border-radius: 0;
+  box-shadow: inset 0 0 0 2px var(--frame), inset -4px -4px 0 0 rgba(0, 0, 0, .06), inset 4px 4px 0 0 rgba(255, 255, 255, .35);
+}
+::-webkit-scrollbar-thumb:hover { background: color-mix(in srgb, var(--accent) 65%, var(--soft)); }
+::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+::-webkit-scrollbar-corner { background: transparent; }

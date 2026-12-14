@@ -1,0 +1,13 @@
+/* スマホ版 Nook だけの見た目の調整 */
+html { -webkit-text-size-adjust: 100%; }
+body { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
+@media (max-width: 640px) {
+  body { padding-left: 10px !important; padding-right: 10px !important; }
+  header { flex-wrap: wrap; gap: 8px !important; margin: 38px 0 12px !important; }
+  header h1 { width: 100%; margin: 0 !important; font-size: 20px !important; }
+  header .spacer { display: none; }
+  header .btn, header .pill { font-size: 12px !important; padding: 5px 9px !important; }
+  .main { gap: 16px !important; }
+  input, select, textarea { font-size: 16px !important; } /* iPhoneで勝手にズームしないように */
+  #drop, .drop, .dropzone { display: none !important; }
+}
